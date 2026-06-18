@@ -31,9 +31,7 @@ if audio_file is not None:
 
         top_matches = data["top_matches"]
 
-        # -------------------------
         # BEST MATCH (Rank 1)
-        # -------------------------
         best = top_matches[0]
 
         st.subheader("🧠 Possible Condition")
@@ -46,9 +44,7 @@ if audio_file is not None:
         {best['answer']}
         """)
 
-        # -------------------------
         # OTHER MATCHES (Rank 2 & 3)
-        # -------------------------
         st.subheader("📌 Other Possible Conditions")
 
         for item in top_matches[1:]:
